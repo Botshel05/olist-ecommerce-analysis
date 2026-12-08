@@ -49,8 +49,10 @@ Olist connects small sellers to large Brazilian marketplaces. Its order data cov
 
 3. **The estimates are padded.** The median order arrives 12 days before its estimated date, and the median delivery takes 10 days.
 4. **Rio de Janeiro is the problem market.** São Paulo has 42% of orders, 9-day average deliveries and 4.5% late. Rio de Janeiro is the second-largest market (13% of orders) but 12% of its orders are late, and it has the lowest average review of the large states. Northern states wait 20 to 30 days and pay 20–28% of the order value in freight, against 14% in São Paulo.
+
+   Across the 27 states, the share of late orders tracks review scores far more closely (correlation −0.89) than delivery time does (−0.46): Amapá and Amazonas wait over 26 days but rarely miss their estimate and still average 4.2 stars, while Alagoas waits about as long, misses one estimate in five and averages 3.9. Customers accept a long delivery if the promise is kept.
 5. **Almost nobody comes back.** Only 3.0% of customers ordered more than once in 20 months, bringing in 5.5% of revenue. In every monthly cohort, fewer than 1% of new customers order again in any later month.
-6. **A third of customers bring in two thirds of revenue.** Big spenders (top third by spend, average about 300 BRL) are 31% of customers and 66% of revenue. About 9,700 of them ordered in the last three months, the best target for a retention campaign.
+6. **A third of customers bring in two thirds of revenue.** Big spenders (top third by spend: 128 BRL or more, average about 300 BRL) are 31% of customers and 66% of revenue. About 9,700 of them last ordered within the final five months of the data (April to August 2018), the best target for a retention campaign.
 
 ![RFM segments](reports/rfm_segments.png)
 
@@ -75,13 +77,14 @@ olist-ecommerce-analysis/
 ├── requirements.txt
 ├── data/
 │   ├── raw/            # Kaggle CSVs (not committed)
-│   └── processed/      # olist.db, built by src/load_data.py (not committed)
+│   └── processed/      # olist.db and dashboard CSVs, built by src/ (not committed)
 ├── notebooks/
 │   └── 01_analysis.ipynb
 ├── sql/
 │   └── queries.sql
 ├── src/
-│   └── load_data.py
+│   ├── load_data.py
+│   └── export_dashboard.py
 └── reports/            # charts used in this README
     ├── delivery_vs_reviews.png
     ├── monthly_revenue.png
@@ -99,6 +102,7 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 # download the dataset and unzip the CSVs into data/raw/
 python src/load_data.py          # writes data/processed/olist.db
+python src/export_dashboard.py   # writes the CSVs used by the Tableau dashboard
 jupyter notebook notebooks/01_analysis.ipynb
 ```
 
