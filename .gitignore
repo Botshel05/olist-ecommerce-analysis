@@ -1,0 +1,13 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Kaggle data (download separately)
+data/raw/
+
+# Database (recreate with python src/load_data.py)
+data/processed/
+
+# Jupyter
+.ipynb_checkpoints/
