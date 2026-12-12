@@ -62,6 +62,15 @@ Olist connects small sellers to large Brazilian marketplaces. Its order data cov
 
 8. **Instalments support bigger baskets.** Credit cards pay for 76% of orders and boleto (a bank payment slip) for 20%. Two thirds of card orders are split into instalments, and orders paid in 7 or more instalments average 334 BRL, against 101 BRL for single payments.
 
+## Dashboard
+
+An interactive Power BI dashboard summarises the analysis: KPIs, the monthly revenue trend, reviews by delivery timing, the top 10 categories and late deliveries by state, with filters for order date and payment method.
+
+![Power BI dashboard](dashboard/screenshots/overview.png)
+
+- [Dashboard as PDF](dashboard/olist_dashboard.pdf)
+- [`dashboard/olist_dashboard.pbix`](dashboard/olist_dashboard.pbix): open it in Power BI Desktop (free, Windows) to use the filters and click through the charts. To rebuild its data, run `python src/export_dashboard.py`.
+
 ## Recommendations
 
 1. **Cut late deliveries, starting with Rio de Janeiro.** It combines a large market with a high late rate, and lateness is what drives 1- and 2-star reviews.
@@ -78,6 +87,10 @@ olist-ecommerce-analysis/
 ├── data/
 │   ├── raw/            # Kaggle CSVs (not committed)
 │   └── processed/      # olist.db and dashboard CSVs, built by src/ (not committed)
+├── dashboard/
+│   ├── olist_dashboard.pbix
+│   ├── olist_dashboard.pdf
+│   └── screenshots/overview.png
 ├── notebooks/
 │   └── 01_analysis.ipynb
 ├── sql/
@@ -102,13 +115,13 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 # download the dataset and unzip the CSVs into data/raw/
 python src/load_data.py          # writes data/processed/olist.db
-python src/export_dashboard.py   # writes the CSVs used by the Tableau dashboard
+python src/export_dashboard.py   # writes the CSVs used by the Power BI dashboard
 jupyter notebook notebooks/01_analysis.ipynb
 ```
 
 ## Tools
 
-Python (pandas, matplotlib), SQL (SQLite), Jupyter, Git.
+Python (pandas, matplotlib), SQL (SQLite), Power BI (DAX), Jupyter, Git.
 
 ## Limitations
 

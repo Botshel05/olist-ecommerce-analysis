@@ -1,4 +1,4 @@
-"""Export Tableau-ready CSVs from data/processed/olist.db.
+"""Export dashboard-ready CSVs from data/processed/olist.db.
 
 Usage:
     python src/export_dashboard.py
@@ -6,7 +6,7 @@ Usage:
 Writes to data/processed/:
   * dashboard_orders.csv  one row per delivered order (Jan 2017 - Aug 2018)
   * dashboard_items.csv   one row per item in those orders, with category
-In Tableau, relate the two files on order_id.
+In Power BI (dashboard/olist_dashboard.pbix), the two files are related on order_id.
 """
 from pathlib import Path
 import sqlite3
@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DB = ROOT / "data" / "processed" / "olist.db"
 OUT = ROOT / "data" / "processed"
 
-# Full names let Tableau place Brazilian states on a map
+# Full names let mapping tools place Brazilian states on a map
 STATES = {
     "AC": "Acre", "AL": "Alagoas", "AP": "Amapá", "AM": "Amazonas", "BA": "Bahia",
     "CE": "Ceará", "DF": "Distrito Federal", "ES": "Espírito Santo", "GO": "Goiás",
