@@ -36,6 +36,7 @@ Olist connects small sellers to large Brazilian marketplaces. Its order data cov
 5. How many customers come back?
 6. Which customer segments (RFM) drive revenue?
 7. How do customers pay?
+8. Which categories are growing fastest?
 
 ## Key findings
 
@@ -60,7 +61,11 @@ Olist connects small sellers to large Brazilian marketplaces. Its order data cov
 
 ![Top categories](reports/top_categories.png)
 
-8. **Instalments support bigger baskets.** Credit cards pay for 76% of orders and boleto (a bank payment slip) for 20%. Two thirds of card orders are split into instalments, and orders paid in 7 or more instalments average 334 BRL, against 101 BRL for single payments.
+8. **The leaders are pulling ahead.** Comparing January–August 2018 with the same months of 2017 (all categories +141%), 6 of the 17 categories with at least 50,000 BRL of 2017 revenue grew faster than the business overall. Health & beauty (+210%) and watches & gifts (+242%) added the most revenue (512,000 and 487,000 BRL), while baby grew fastest (+269%) from a smaller base. Bed, bath & table (+109%) lost its place as the largest category, and cool stuff almost stalled (+10%). Construction tools went from almost nothing to about 190,000 BRL, a new category to watch.
+
+![Category growth](reports/category_growth.png)
+
+9. **Instalments support bigger baskets.** Credit cards pay for 76% of orders and boleto (a bank payment slip) for 20%. Two thirds of card orders are split into instalments, and orders paid in 7 or more instalments average 334 BRL, against 101 BRL for single payments.
 
 ## Dashboard
 
@@ -99,6 +104,7 @@ olist-ecommerce-analysis/
 │   ├── load_data.py
 │   └── export_dashboard.py
 └── reports/            # charts used in this README
+    ├── category_growth.png
     ├── delivery_vs_reviews.png
     ├── monthly_revenue.png
     ├── rfm_segments.png
