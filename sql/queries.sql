@@ -209,3 +209,26 @@ WHERE order_status = 'delivered'
   AND purchase_month BETWEEN '2017-01' AND '2018-08'
 GROUP BY 1
 ORDER BY MIN(installments);
+
+-- Q8. Which categories are growing fastest? ---------------------------------
+-- January-August 2018 against January-August 2017 (the data stops in August
+-- 2018). Only categories with at least 50,000 BRL in Jan-Aug 2017 are ranked.
+-- All categories together grew 141%.
+WITH by_year AS (
+    SELECT p.category,
+           SUM(CASE WHEN f.purchase_month BETWEEN '2017-01' AND '2017-08' THEN i.price ELSE 0 END) AS rev_2017,
+           SUM(CASE WHEN f.purchase_month BETWEEN '2018-01' AND '2018-08' THEN i.price ELSE 0 END) AS rev_2018
+    FROM order_items i
+    JOIN order_facts f ON f.order_id = i.order_id
+    JOIN products p    ON p.product_id = i.product_id
+    WHERE f.order_status = 'delivered'
+    GROUP BY p.category
+)
+SELECT category,
+       ROUND(rev_2017, 0)                                 AS rev_2017,
+       ROUND(rev_2018, 0)                                 AS rev_2018,
+       ROUND(rev_2018 - rev_2017, 0)                      AS change,
+       ROUND(100.0 * (rev_2018 - rev_2017) / rev_2017, 0) AS growth_pct
+FROM by_year
+WHERE rev_2017 >= 50000
+ORDER BY growth_pct DESC;
