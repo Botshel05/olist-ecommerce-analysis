@@ -49,7 +49,7 @@ Olist connects small sellers to large Brazilian marketplaces. Its order data cov
 ![Delivery vs reviews](reports/delivery_vs_reviews.png)
 
 3. **The estimates are padded.** The median order arrives 12 days before its estimated date, and the median delivery takes 10 days.
-4. **Rio de Janeiro is the problem market.** São Paulo has 42% of orders, 9-day average deliveries and 4.5% late. Rio de Janeiro is the second-largest market (13% of orders) but 12% of its orders are late, and it has the lowest average review of the five largest states. Northern states wait 20 to 30 days and pay 20–28% of the order value in freight, against 14% in São Paulo.
+4. **Rio de Janeiro is the problem market.** São Paulo has 42% of orders, 9-day average deliveries and 4.5% late. Rio de Janeiro is the second-largest market (13% of orders) but 12% of its orders are late, and it has the lowest average review of the five largest states. Northern states wait 18 to 30 days and pay 20–28% of the order value in freight, against 14% in São Paulo.
 
    Across the 27 states, the share of late orders tracks review scores far more closely (correlation −0.89) than delivery time does (−0.46): Amapá and Amazonas wait over 26 days but rarely miss their estimate and still average 4.2 stars, while Alagoas waits about as long, misses one estimate in five and averages 3.9. In this data, missing the estimate matters more for reviews than how long the delivery takes.
 5. **Almost nobody comes back.** Only 3.0% of customers ordered more than once in 20 months, bringing in 5.5% of revenue. In every monthly cohort, fewer than 1% of new customers order again in any later month.
@@ -57,11 +57,11 @@ Olist connects small sellers to large Brazilian marketplaces. Its order data cov
 
 ![RFM segments](reports/rfm_segments.png)
 
-7. **Revenue is spread across categories.** The top 10 of 74 categories make up 63% of revenue, led by health & beauty (9.3%) and watches & gifts (8.8%). Watches & gifts has the highest average item price of the top 10 (about 199 BRL).
+7. **Revenue is spread across categories.** The top 10 of 74 categories make up 62% of revenue, led by health & beauty (9.3%) and watches & gifts (8.8%). Watches & gifts has the highest average item price of the top 10 (about 199 BRL).
 
 ![Top categories](reports/top_categories.png)
 
-8. **The leaders are pulling ahead.** Comparing January–August 2018 with the same months of 2017 (all categories +141%), 6 of the 17 categories with at least 50,000 BRL of 2017 revenue grew faster than the business overall. Health & beauty (+210%) and watches & gifts (+242%) added the most revenue (512,000 and 487,000 BRL), while baby grew fastest (+269%) from a smaller base. Bed, bath & table (+109%) lost its place as the largest category, and cool stuff almost stalled (+10%). Construction tools went from almost nothing to about 190,000 BRL, a new category to watch.
+8. **The leaders are pulling ahead.** Comparing January–August 2018 with the same months of 2017 (all categories +141%), 6 of the 17 categories with at least 50,000 BRL of 2017 revenue grew faster than the business overall. Health & beauty (+210%) and watches & gifts (+242%) added the most revenue (512,000 and 487,000 BRL), while baby grew fastest (+269%) from a smaller base. Bed, bath & table (+109%) lost its place as the largest category, and cool stuff almost stalled (+10%). The three construction tools categories (construction, lights and safety) went from about 4,000 BRL to 190,000 BRL together.
 
 ![Category growth](reports/category_growth.png)
 
