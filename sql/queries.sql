@@ -6,7 +6,8 @@
 --  * Money is in Brazilian reais (BRL). "Revenue" here means product sales
 --    (sum of item prices), excluding freight.
 --  * Analysis window: delivered orders purchased January 2017 to August 2018.
---    The months before and after have only a handful of orders.
+--    The months before and after have very few orders (324 in October 2016,
+--    16 or fewer in each of the others).
 --  * customer_id is unique per order. Use customer_unique_id to follow a
 --    person across orders.
 

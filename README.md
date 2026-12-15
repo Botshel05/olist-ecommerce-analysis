@@ -11,7 +11,7 @@ Olist connects small sellers to large Brazilian marketplaces. Its order data cov
 - **Source:** [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) on Kaggle (CC BY-NC-SA 4.0)
 - **Size:** 99,441 orders, 112,650 order items, 96,096 customers, 3,095 sellers, 9 CSV files
 - **Period:** September 2016 to October 2018
-- **Scope used here:** delivered orders purchased from January 2017 to August 2018 (96,211 orders). The months before and after have only a handful of orders.
+- **Scope used here:** delivered orders purchased from January 2017 to August 2018 (96,211 orders). The months before and after have very few orders (324 in October 2016, 16 or fewer in each of the others).
 - **Money:** Brazilian reais (BRL). "Revenue" means product sales, excluding freight.
 - **Known issues:**
   - `customer_id` is new for every order. `customer_unique_id` identifies the person, so it's used for repeat purchases.
