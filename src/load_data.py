@@ -77,9 +77,10 @@ def build_order_facts(t):
         freight_value=("freight_value", "sum"),
         n_sellers=("seller_id", "nunique"),
     )
-    pay = t["payments"].groupby("order_id").agg(
+    # The CSV is not sorted by payment_sequential, so sort first: "first" is then payment 1
+    pay = t["payments"].sort_values(["order_id", "payment_sequential"]).groupby("order_id").agg(
         payment_value=("payment_value", "sum"),
-        payment_type=("payment_type", "first"),   # main method (payment_sequential 1 comes first)
+        payment_type=("payment_type", "first"),
         installments=("payment_installments", "max"),
     )
     # A few orders have more than one review: average them
