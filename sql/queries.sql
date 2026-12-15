@@ -211,8 +211,8 @@ GROUP BY 1
 ORDER BY MIN(installments);
 
 -- Q8. Which categories are growing fastest? ---------------------------------
--- January-August 2018 against January-August 2017 (the data stops in August
--- 2018). Only categories with at least 50,000 BRL in Jan-Aug 2017 are ranked.
+-- January–August 2018 against January–August 2017 (the data stops in August
+-- 2018). Only categories with at least 50,000 BRL in January–August 2017 are ranked.
 -- All categories together grew 141%.
 WITH by_year AS (
     SELECT p.category,
