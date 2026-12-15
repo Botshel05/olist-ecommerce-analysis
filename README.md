@@ -44,16 +44,16 @@ Olist connects small sellers to large Brazilian marketplaces. Its order data cov
 
 ![Monthly revenue](reports/monthly_revenue.png)
 
-2. **Late delivery goes with bad reviews more than anything else measured.** About 7% of orders arrive after the estimated date. Orders delivered on time average 4.3 stars; orders 1–7 days late average 2.7, and orders 8 or more days late average 1.7, with 79% of them rated 1 or 2 stars.
+2. **Late orders get much worse reviews.** About 7% of orders arrive after the estimated date. Orders delivered on time average 4.3 stars; orders 1–7 days late average 2.7, and orders 8 or more days late average 1.7, with 79% of them rated 1 or 2 stars.
 
 ![Delivery vs reviews](reports/delivery_vs_reviews.png)
 
-3. **The estimates are padded.** The median order arrives 12 days before its estimated date, and the median delivery takes 10 days.
+3. **Delivery estimates are cautious.** The median order arrives 12 days before its estimated date, and the median delivery takes 10 days.
 4. **Rio de Janeiro is the problem market.** São Paulo has 42% of orders, 9-day average deliveries and 4.5% late. Rio de Janeiro is the second-largest market (13% of orders) but 12% of its orders are late, and it has the lowest average review of the five largest states. Northern states wait 18 to 30 days and pay 20–28% of the order value in freight, against 14% in São Paulo.
 
    Across the 27 states, the share of late orders tracks review scores far more closely (correlation −0.89) than delivery time does (−0.46): Amapá and Amazonas wait over 26 days but rarely miss their estimate and still average 4.2 stars, while Alagoas waits about as long, misses one estimate in five and averages 3.9. In this data, missing the estimate matters more for reviews than how long the delivery takes.
 5. **Almost nobody comes back.** Only 3.0% of customers ordered more than once in 20 months, bringing in 5.5% of revenue. In every monthly cohort, fewer than 1% of new customers order again in any later month.
-6. **A third of customers bring in two thirds of revenue.** Big spenders (top third by spend: 128 BRL or more, average about 300 BRL) are 31% of customers and 66% of revenue. About 9,700 of them last ordered within the final five months of the data (April to August 2018), the best target for a retention campaign.
+6. **A third of customers bring in two thirds of revenue.** Big spenders (top third by spend: 128 BRL or more, average about 300 BRL) are 31% of customers and 66% of revenue. About 9,700 of them last ordered within the final five months of the data (April to August 2018).
 
 ![RFM segments](reports/rfm_segments.png)
 
@@ -78,7 +78,7 @@ An interactive Power BI dashboard summarises the analysis: KPIs, the monthly rev
 
 ## Recommendations
 
-1. **Cut late deliveries, starting with Rio de Janeiro.** It combines a large market with a high late rate, and lateness is what drives 1- and 2-star reviews.
+1. **Cut late deliveries, starting with Rio de Janeiro.** It combines a large market with a high late rate, and late orders are far more likely to get 1 or 2 stars: 49% of orders 1–7 days late and 79% of those 8 or more days late, against 9% of orders on time.
 2. **Test a retention offer for recent big spenders.** With 3% repeat customers, growth depends on new customers. The 9,700 recent big spenders are the natural group for a first test.
 3. **Keep instalments available on expensive items.** 69% of orders in the top third by value (147 BRL or more) are paid in instalments. Whether showing them more prominently raises spending would need an A/B test.
 4. **Test tighter delivery estimates.** Most orders arrive well before the promised date, and a shorter promise may convert better. The data can't show this, so it needs an A/B test.
